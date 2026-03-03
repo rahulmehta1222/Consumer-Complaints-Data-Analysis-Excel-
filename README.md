@@ -37,8 +37,6 @@ The dataset contains consumer complaint records with fields such as:
 - **Most timely responses:** (Example) Company A  
 - **Consumer dispute percentages:** Low relative to complaint volume
 
-## 📷 Screenshots
-*(Add a screenshot of your dashboard here)*
 
 ## 📌 Learning Outcomes
 ✔ Data cleaning and transformation in Excel  
@@ -47,11 +45,5 @@ The dataset contains consumer complaint records with fields such as:
 ✔ KPI calculation and reporting  
 ✔ Excel dashboard creation
 
-## 🧠 How to Open and Explore
-1. Open `Consumer Complaint Analysis.xlsx`  
-2. Explore the pivot sheets for insights  
-3. Review the Dashboard tab to see visual KPIs
 
-## 📌 Contact
-For any questions, feel free to connect with me:
-*(Add your email or LinkedIn once ready)*
+
